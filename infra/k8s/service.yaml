@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: competent-vaishali-6c27d9ebca-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: competent-vaishali-6c27d9ebca
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
